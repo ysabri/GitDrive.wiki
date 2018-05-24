@@ -793,7 +793,7 @@ The Controller
 The View
 ========
 
-.. image:: ./mockup.PNG
+.. image:: https://imgur.com/a/y9K9nUR
 
 ======
 Limits
